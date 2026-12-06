@@ -193,3 +193,7 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır. Daha fazla bilgi için [L
   <i>"Radarın her pikselinde bir matematik, her yankısında bir fizik yatar."</i><br>
   <b>Radar Sistemleri El Kitabı Geliştirme Ekibi</b>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
